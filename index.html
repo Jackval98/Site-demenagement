@@ -138,19 +138,24 @@ nav{display:flex;gap:20px}nav a{text-decoration:none;font-weight:600;padding:10p
 </div></div></section>
 
 <style>
-#histoire .in{display:grid;gap:34px 70px;align-items:center}
-#histoire svg{width:100%;border-radius:14px;display:block}#histoire p{margin-top:16px;font-size:18px}
-@media(min-width:860px){#histoire .in{grid-template-columns:1fr 1fr}}
+.duo{display:grid;gap:20px;margin-bottom:clamp(30px,5vw,52px)}
+.duo figure{margin:0}.duo img{display:block;width:100%;height:auto;border-radius:14px}
+.duo figcaption{margin-top:10px;font-weight:800;font-size:19px}
+#histoire p{margin-top:16px;font-size:18px}#histoire .note{font-size:14px;margin-top:22px}
+@media(min-width:640px){.duo{grid-template-columns:1.5fr 1fr}}
+@media(min-width:860px){.story{display:grid;grid-template-columns:1fr 1.3fr;gap:0 60px}.story p:first-child{margin-top:0}}
 </style>
 <section class="band" id="histoire"><div class="in">
-<svg viewBox="0 0 560 400" role="img" aria-label="Deux judogis, un blanc et un bleu"><path fill="#e9efff" d="M0 0h560v400H0z"/><path fill="#d92b1c" d="M0 318h560v82H0z"/><path stroke="#b32013" stroke-width="4" d="M0 360h560M140 318l-24 82M280 318v82M420 318l24 82"/><path stroke="#11162b" stroke-width="8" d="M0 52h560"/>
-<g id="gi"><path fill="none" stroke="#11162b" stroke-width="6" d="M155 52v24"/><path class="g" fill="#fff" d="M118 76h74l62 34 14 104-46 8-10-52v136H98V170l-10 52-46-8 14-104z"/><path fill="#cbd6f2" d="M98 280h114v26H98zM98 170l-10 52-14-2 14-70zM212 170l10 52 14-2-14-70z"/><path fill="none" stroke="#9fb0dc" stroke-width="13" d="m126 78 48 100v124M184 78l-54 106"/><path fill="#11162b" d="M94 208h122v22H94zM148 226l-26 66 20 6 24-68zM162 226l28 62-19 8-25-66z"/><rect x="140" y="203" width="32" height="32" rx="7" fill="#2a3152"/></g>
-<g transform="translate(250 0)"><path fill="none" stroke="#11162b" stroke-width="6" d="M155 52v24"/><path fill="#1a45c9" d="M118 76h74l62 34 14 104-46 8-10-52v136H98V170l-10 52-46-8 14-104z"/><path fill="#0f2c8a" d="M98 280h114v26H98zM98 170l-10 52-14-2 14-70zM212 170l10 52 14-2-14-70z"/><path fill="none" stroke="#0f2c8a" stroke-width="13" d="m126 78 48 100v124M184 78l-54 106"/><path fill="#11162b" d="M94 208h122v22H94zM148 226l-26 66 20 6 24-68zM162 226l28 62-19 8-25-66z"/><rect x="140" y="203" width="32" height="32" rx="7" fill="#2a3152"/></g></svg>
-<div><h2 data-en="From the judo mat to your staircase">Du tatami à votre escalier</h2>
+<div class="duo">
+<figure><img src="photos/jacob-valois.jpg" width="1400" height="933" loading="lazy" alt="Jacob Valois en judogi blanc, tout sourire, montrant la feuille d'érable sur sa veste"><figcaption>Jacob Valois</figcaption></figure>
+<figure><img src="photos/arthur-margelidon.jpg" width="400" height="400" loading="lazy" alt="Arthur Margelidon en judogi bleu, souriant, la main sur sa ceinture noire"><figcaption>Arthur Margelidon</figcaption></figure>
+</div>
+<div class="story"><h2 data-en="From the judo mat to your staircase">Du tatami à votre escalier</h2><div>
 <p data-en="We are Jacob Valois and Arthur Margelidon, two friends who met the world's best on the judo mat.">On est Jacob Valois et Arthur Margelidon, deux amis qui ont affronté les meilleurs au monde en judo.</p>
 <p data-en="Arthur competed at the Olympic Games in Tokyo and Paris. Jacob was ranked 16th in the world and in position to qualify for the 2020 Games when they were postponed.">Arthur a participé aux Jeux olympiques de Tokyo et de Paris. Jacob était 16e au classement mondial et en position de qualification pour les Jeux de 2020 quand ils ont été reportés.</p>
 <p data-en="Judo taught us to lift properly, keep our balance and work as a team. Those are the same skills it takes to get a fridge down from the third floor.">Le judo nous a appris à bien lever, à garder l'équilibre et à travailler en équipe. C'est exactement ce que ça prend pour descendre un frigo du troisième étage.</p>
-<p data-en="We have been moving people since 2020.">On fait des déménagements depuis 2020.</p></div>
+<p data-en="We have been moving people since 2020.">On fait des déménagements depuis 2020.</p>
+<p class="note" data-en="Photos: International Judo Federation">Photos : Fédération internationale de judo</p></div></div>
 </div></section>
 
 <style>
