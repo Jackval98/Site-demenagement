@@ -34,11 +34,11 @@ header .in{display:flex;align-items:center;gap:22px}
 .logo svg{width:44px;flex:none}
 nav{display:flex;gap:20px}nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline}
 #lang{min-width:48px;min-height:44px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);font:800 15px Figtree,sans-serif;cursor:pointer}
-@media(max-width:860px){nav{display:none}}
+nav a{white-space:nowrap}@media(max-width:1040px){nav{display:none}}
 </style>
 <header><div class="in">
 <a class="logo" href="#accueil"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M0 10h48v9H0z" fill="#11162b"/><path d="M19 18 9 32h9l8-12zM29 18l10 14h-9l-8-12z" fill="#11162b"/><rect x="17" y="6" width="14" height="17" rx="4" fill="#d92b1c"/></svg><span>Super Déménagement<br>Montréal</span></a>
-<nav><a href="#tarif" data-en="Rates">Tarif</a><a href="#services">Services</a><a href="#secteurs" data-en="Areas">Secteurs</a><a href="#histoire" data-en="Our story">Notre histoire</a><a href="#reserver" data-en="Book">Réserver</a></nav>
+<nav><a href="#tarif" data-en="Rates">Tarif</a><a href="#services">Services</a><a href="#soin" data-en="Protection">Protection</a><a href="#secteurs" data-en="Areas">Secteurs</a><a href="#histoire" data-en="Our story">Notre histoire</a><a href="#reserver" data-en="Book">Réserver</a></nav>
 <button id="lang" type="button" aria-label="Switch to English">EN</button>
 </div></header>
 <main>
@@ -118,9 +118,40 @@ nav{display:flex;gap:20px}nav a{text-decoration:none;font-weight:600;padding:10p
 </style>
 <section class="band" id="services"><div class="in"><h2 data-en="What we move">Ce qu'on déménage</h2>
 <div class="srv">
-<article><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#1a45c9" d="M0 0h360v210H0z"/><path fill="#0f2c8a" d="M0 165h360v45H0z"/><path fill="#d92b1c" d="M90 78q0-18 18-18h144q18 0 18 18v60H90z"/><path fill="#b32013" d="M178 60h4v64h-4z"/><path fill="#ff5a48" d="M66 98q0-14 15-14t15 14v24h168V98q0-14 15-14t15 14v62H66z"/><path fill="#aa1d11" d="M66 146h228v18H66z"/><path fill="#11162b" d="M80 164h12v14H80zM268 164h12v14h-12z"/><path fill="#ffe9c7" d="m308 58 12-34h26l12 34z"/><path stroke="#fff" stroke-width="5" d="M333 58v118M316 177h34"/></svg><div><h3 data-en="Residential">Résidentiel</h3><p data-en="Apartment, condo or house, from the first box to the last piece of furniture.">Appartement, condo ou maison, de la première boîte au dernier meuble.</p></div></article>
-<article><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#d92b1c" d="M0 0h360v210H0z"/><path fill="#aa1d11" d="M0 170h360v40H0z"/><path fill="#fff" d="M50 104h210v14H50z"/><path fill="#cfd8ee" d="M60 118h12v62H60zM190 118h60v62h-60z"/><path stroke="#8d97b5" stroke-width="3" d="M190 138h60M190 159h60M214 128h12M214 149h12M214 170h12"/><path fill="#11162b" d="M88 40h84v52H88zM124 92h12v12h-12z"/><path fill="#7fa4ff" d="M94 46h72v40H94z"/><path fill="#1a45c9" d="M286 60h40q8 0 8 8v50h-56V68q0-8 8-8zM272 122h66v12h-66z"/><path stroke="#11162b" stroke-width="6" fill="none" d="M305 134v30m-22 14 22-14 22 14"/></svg><div><h3 data-en="Commercial">Commercial</h3><p data-en="Offices and shops: desks, equipment, files and inventory.">Bureaux et commerces : postes de travail, équipement, dossiers et inventaire.</p></div></article>
-<article><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7fa4ff" d="M0 0h360v210H0z"/><path fill="#cfd8ee" d="M40 34h280v142H40z"/><path fill="#1a45c9" d="M30 22h300v20H30z"/><path fill="#11162b" d="M78 58h204v118H78z"/><path fill="#fff" d="M78 58h204v34H78z"/><path stroke="#b9c5e4" stroke-width="3" d="M78 69h204M78 81h204"/><path fill="#c98a4b" d="M98 124h58v52H98zM196 116h66v60h-66z"/><path fill="#dda163" d="M156 134h42v42h-42z"/><path fill="#f0d3a8" d="M122 124h10v52h-10zM224 116h10v60h-10zM172 134h9v42h-9z"/><path fill="#0f2c8a" d="M0 176h360v34H0z"/></svg><div><h3 data-en="Storage">Entreposage</h3><p data-en="Between two addresses? We store your belongings until you are ready.">Entre deux adresses? On entrepose vos biens jusqu'à ce que vous soyez prêt.</p></div></article>
+<article><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#1a45c9" d="M0 0h360v210H0z"/><path fill="#0f2c8a" d="M0 165h360v45H0z"/><path fill="#d92b1c" d="M90 78q0-18 18-18h144q18 0 18 18v60H90z"/><path fill="#b32013" d="M178 60h4v64h-4z"/><path fill="#ff5a48" d="M66 98q0-14 15-14t15 14v24h168V98q0-14 15-14t15 14v62H66z"/><path fill="#aa1d11" d="M66 146h228v18H66z"/><path fill="#11162b" d="M80 164h12v14H80zM268 164h12v14h-12z"/><path fill="#ffe9c7" d="m308 58 12-34h26l12 34z"/><path stroke="#fff" stroke-width="5" d="M333 58v118M316 177h34"/></svg><div><h3 data-en="Residential">Résidentiel</h3><p data-en="Apartment, condo or house. We carry, protect, load and unload, and we put each item in the room you choose.">Appartement, condo ou maison. On transporte, on protège, on charge et on décharge, puis on place chaque chose dans la pièce de votre choix.</p></div></article>
+<article><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#d92b1c" d="M0 0h360v210H0z"/><path fill="#aa1d11" d="M0 170h360v40H0z"/><path fill="#fff" d="M50 104h210v14H50z"/><path fill="#cfd8ee" d="M60 118h12v62H60zM190 118h60v62h-60z"/><path stroke="#8d97b5" stroke-width="3" d="M190 138h60M190 159h60M214 128h12M214 149h12M214 170h12"/><path fill="#11162b" d="M88 40h84v52H88zM124 92h12v12h-12z"/><path fill="#7fa4ff" d="M94 46h72v40H94z"/><path fill="#1a45c9" d="M286 60h40q8 0 8 8v50h-56V68q0-8 8-8zM272 122h66v12h-66z"/><path stroke="#11162b" stroke-width="6" fill="none" d="M305 134v30m-22 14 22-14 22 14"/></svg><div><h3 data-en="Commercial">Commercial</h3><p data-en="Offices and shops: desks, equipment, files and inventory. We plan the move with you so your business gets going again quickly.">Bureaux et commerces : postes de travail, équipement, dossiers et inventaire. On planifie avec vous pour que vos activités reprennent vite.</p></div></article>
+<article><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7fa4ff" d="M0 0h360v210H0z"/><path fill="#cfd8ee" d="M40 34h280v142H40z"/><path fill="#1a45c9" d="M30 22h300v20H30z"/><path fill="#11162b" d="M78 58h204v118H78z"/><path fill="#fff" d="M78 58h204v34H78z"/><path stroke="#b9c5e4" stroke-width="3" d="M78 69h204M78 81h204"/><path fill="#c98a4b" d="M98 124h58v52H98zM196 116h66v60h-66z"/><path fill="#dda163" d="M156 134h42v42h-42z"/><path fill="#f0d3a8" d="M122 124h10v52h-10zM224 116h10v60h-10zM172 134h9v42h-9z"/><path fill="#0f2c8a" d="M0 176h360v34H0z"/></svg><div><h3 data-en="Storage">Entreposage</h3><p data-en="Between two addresses, or renovating? We store your belongings until you are ready. Tell us how long you need and we will include it in your estimate.">Entre deux adresses ou en rénovation? On entrepose vos biens jusqu'à ce que vous soyez prêt. Dites-nous pour combien de temps et on l'ajoute à votre soumission.</p></div></article>
+</div></div></section>
+
+<style>
+#soin{background:var(--mat)}
+.care{display:grid;gap:34px 60px;align-items:center;margin-top:30px}.care svg{display:block;width:100%;border-radius:14px}
+.care ul{list-style:none;margin:0;padding:0}.care li{padding:18px 0;border-top:2px solid #b9c8f3}.care p,.why p{margin-top:6px}
+.why{display:grid;gap:28px 60px;margin-top:28px}#soin h2+p{margin-top:14px;font-size:19px}.sub{margin-top:clamp(44px,6vw,72px)}
+@media(min-width:640px){.why{grid-template-columns:1fr 1fr}}
+@media(min-width:860px){.care{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="soin"><div class="in">
+<h2 data-en="Your furniture, protected from door to door">Vos meubles, protégés d'une porte à l'autre</h2>
+<p data-en="A good move is one where everything arrives in the same condition it left.">Un bon déménagement, c'est quand tout arrive dans le même état qu'au départ.</p>
+<div class="care">
+<svg viewBox="0 0 560 420" role="img" aria-label="Divan, commode et lampe enveloppés de couvertures dans le camion"><path fill="#11162b" d="M0 0h560v420H0z"/><path fill="#cfd8ee" d="M34 34h492v322H34z"/><path fill="#e9efff" d="M34 34h492v22H34z"/><path stroke="#aebbdc" stroke-width="4" d="M116 56v300M198 56v300M280 56v300M362 56v300M444 56v300"/><path fill="#c98a4b" d="M34 330h492v46H34z"/><path stroke="#a86d34" stroke-width="3" d="M34 346h492M34 361h492"/><path fill="#d92b1c" d="M34 170h492v12H34zM34 262h492v12H34z"/>
+<path fill="#1a45c9" d="M58 116q58-14 116 0v214H58z"/><path fill="#0f2c8a" d="M148 111q14 2 26 5v214h-26z"/><path fill="none" stroke="#6f90f2" stroke-width="3" stroke-dasharray="9 7" d="M58 158h116M58 206h116M58 254h116M58 302h116M96 111v219M134 110v220"/>
+<path fill="#1a45c9" d="M212 212q0-20 22-20h232q22 0 22 20v28q28 2 28 28v52H186v-52q0-26 26-28z"/><path fill="#0f2c8a" d="M186 296h330v24H186z"/><path fill="none" stroke="#6f90f2" stroke-width="3" stroke-dasharray="9 7" d="M216 228h268M186 262h330M260 192v128M334 192v128M408 192v128M466 194v126"/><path fill="#11162b" d="M204 320h18v12h-18zM480 320h18v12h-18z"/>
+<path fill="#dda163" d="M224 122h84v70h-84zM392 134h74v58h-74z"/><path fill="#f0d3a8" d="M259 122h14v70h-14zM422 134h14v58h-14z"/><path fill="#c98a4b" d="M308 142h72v50h-72z"/><path fill="#f0d3a8" d="M338 142h12v50h-12z"/>
+<path fill="#d92b1c" d="M107 90h16v240h-16zM344 180h16v146h-16z"/><path fill="#8d150b" d="M103 224h24v26h-24zM340 236h24v26h-24z"/></svg>
+<ul>
+<li><h3 data-en="Every piece of furniture is covered">Chaque meuble est couvert</h3><p data-en="We wrap all your furniture in protective blankets before moving it.">On enveloppe tous vos meubles dans des couvertures de protection avant de les déplacer.</p></li>
+<li><h3 data-en="The right gear for each item">Le bon matériel pour chaque objet</h3><p data-en="Mattresses, screens, mirrors, appliances: we add whatever protection the item needs.">Matelas, écrans, miroirs, électroménagers : on ajoute la protection nécessaire selon l'objet.</p></li>
+<li><h3 data-en="A solid load">Un chargement solide</h3><p data-en="We place and steady your belongings in the truck to limit movement on the road.">On place et on stabilise vos biens dans le camion pour limiter les mouvements en route.</p></li>
+<li><h3 data-en="Insurance is included">L'assurance est incluse</h3><p data-en="It is part of the hourly rate, at no extra cost.">Elle fait partie du tarif horaire, sans supplément.</p></li>
+</ul></div>
+<h2 class="sub" data-en="Why choose us">Pourquoi nous choisir</h2>
+<div class="why">
+<div><h3 data-en="Quality work">Un travail de qualité</h3><p data-en="We take the time to do things right, from the first box to the last piece of furniture.">On prend le temps de bien faire les choses, de la première boîte jusqu'au dernier meuble.</p></div>
+<div><h3 data-en="Years of experience">Des années d'expérience</h3><p data-en="We have been moving people since 2020. Tight stairs and heavy furniture are familiar ground.">On fait des déménagements depuis 2020. Les escaliers serrés et les meubles lourds, on connaît ça.</p></div>
+<div><h3 data-en="A price that is easy to understand">Un prix facile à comprendre</h3><p data-en="One hourly rate for two movers, the truck and insurance. You get a free estimate before you decide.">Un seul tarif horaire pour les deux déménageurs, le camion et l'assurance. Vous recevez une soumission gratuite avant de décider.</p></div>
+<div><h3 data-en="Strength and technique">La force et la technique</h3><p data-en="Two high-level athletes used to working hard and staying in control.">Deux athlètes de haut niveau, habitués à travailler fort et à garder le contrôle.</p></div>
 </div></div></section>
 
 <style>
@@ -214,11 +245,30 @@ form :is(input,select,textarea):focus{border-color:var(--blue);outline:3px solid
 </div></div></section>
 
 <style>
+#prep{background:var(--red);color:#fff}#prep p{margin-top:14px;font-size:19px}
+#prep ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0 60px}#prep li{border-top:2px solid #ff9a8f;padding:15px 0;font-weight:600;font-size:18px}
+@media(min-width:700px){#prep ul{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="prep"><div class="in"><h2 data-en="How to save time on moving day">Comment gagner du temps le jour même</h2>
+<p data-en="You pay by the hour. A little preparation lowers your bill.">Vous payez à l'heure : un peu de préparation fait baisser la facture.</p>
+<ul><li data-en="Book early, especially for July 1 and month-ends.">Réservez tôt, surtout pour le 1er juillet et les fins de mois.</li>
+<li data-en="Close your boxes and write the room on them.">Fermez vos boîtes et écrivez la pièce dessus.</li>
+<li data-en="Keep boxes of books small, they get heavy fast.">Gardez les boîtes de livres petites, elles sont vite lourdes.</li>
+<li data-en="Reserve the elevator if your building has one.">Réservez l'ascenseur si votre immeuble en a un.</li>
+<li data-en="Plan a parking spot for the truck at both addresses.">Prévoyez une place pour le camion aux deux adresses.</li>
+<li data-en="Empty and unplug the fridge the day before.">Videz et débranchez le frigo la veille.</li>
+<li data-en="Keep documents, jewellery, medication and keys with you.">Gardez avec vous papiers, bijoux, médicaments et clés.</li>
+<li data-en="Take photos of your valuables.">Prenez des photos de vos objets de valeur.</li>
+</ul></div></section>
+
+<style>
 .faq{margin-top:22px}.faq details{border-top:2px solid var(--ink)}.faq details:last-child{border-bottom:2px solid var(--ink)}
 .faq summary{padding:18px 0;font-weight:800;font-size:19px;cursor:pointer}.faq p{padding-bottom:20px}
 </style>
 <section class="band"><div class="in"><h2 data-en="Good to know before you book">Bon à savoir avant de réserver</h2><div class="faq">
 <details open><summary data-en="Are my belongings insured?">Est-ce que mes biens sont assurés?</summary><p data-en="Yes, insurance is included in the hourly rate. Ask us for the coverage details when we confirm your booking.">Oui, l'assurance est incluse dans le tarif horaire. Demandez-nous les détails de la couverture au moment de la confirmation.</p></details>
+<details><summary data-en="How do you protect my furniture?">Comment protégez-vous mes meubles?</summary><p data-en="We wrap all furniture in blankets and add the protection fragile items need. Tell us about delicate pieces in the form.">On enveloppe tous les meubles dans des couvertures et on ajoute la protection nécessaire pour les objets fragiles. Signalez-nous vos pièces délicates dans le formulaire.</p></details>
+<details><summary data-en="How long will my move take?">Combien de temps va durer mon déménagement?</summary><p data-en="It mostly depends on how much you have, the floors, the parking and the distance between addresses. Give us those details and we will estimate the length for free.">Ça dépend surtout de la quantité de biens, des étages, du stationnement et de la distance entre les deux adresses. Donnez-nous ces détails et on évalue la durée gratuitement.</p></details>
 <details><summary data-en="What if my move takes less than 4 hours?">Et si mon déménagement dure moins de 4 heures?</summary><p data-en="The minimum is 4 hours per job, which is $500 before applicable taxes.">Le minimum est de 4 heures par contrat, soit 500 $ avant les taxes applicables.</p></details>
 <details><summary data-en="Is my date booked as soon as I send the form?">Ma date est-elle réservée dès l'envoi du formulaire?</summary><p data-en="Not yet. We check our availability, then contact you to confirm.">Pas encore. On vérifie nos disponibilités, puis on vous contacte pour confirmer.</p></details>
 </div></div></section>
