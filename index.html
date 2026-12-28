@@ -217,7 +217,7 @@ nav a{white-space:nowrap}@media(max-width:1040px){nav{display:none}}
 <style>
 #reserver{background:var(--blue);color:#fff}
 #reserver .in{display:grid;gap:34px 60px}
-.steps{padding:0;margin:24px 0 0;list-style:none}.steps li{padding:16px 0;border-top:2px solid #6f90f2}.steps b{display:block;font-size:19px}
+.steps{padding:0;margin:24px 0 0;list-style:none}.steps li{padding:16px 0;border-top:2px solid #6f90f2}.steps b{display:block;font-size:19px}.call{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.call b{flex:1 1 100%;font-size:19px}.call .btn{white-space:nowrap}
 form,#done{background:#fff;color:var(--ink);border-radius:14px;padding:clamp(20px,4vw,36px)}
 form{display:grid;gap:18px}.two{display:grid;gap:18px}
 label,legend{font-weight:600;font-size:16px}form label>span{display:block;margin-bottom:6px}
@@ -235,7 +235,8 @@ fieldset{border:0;padding:0;margin:0}fieldset .ok{margin-top:12px;font-size:16px
 <div><h2 data-en="Choose your date">Choisissez votre date</h2>
 <ol class="steps"><li><b data-en="You fill out the form">Vous remplissez le formulaire</b><span data-en="Date, addresses and size of the move.">Date, adresses et taille du déménagement.</span></li>
 <li><b data-en="We contact you">On vous contacte</b><span data-en="We confirm availability and give you a free estimate.">On confirme la disponibilité et on vous donne une soumission gratuite.</span></li>
-<li><b data-en="Your date is booked">Votre date est réservée</b><span data-en="Only after our confirmation, so there are no double bookings.">Seulement après notre confirmation, pour éviter les doubles réservations.</span></li></ol></div>
+<li><b data-en="Your date is booked">Votre date est réservée</b><span data-en="Only after our confirmation, so there are no double bookings.">Seulement après notre confirmation, pour éviter les doubles réservations.</span></li></ol>
+<div class="call"><b data-en="Prefer to call?">Vous préférez appeler?</b><a class="btn line" href="tel:+15147972064">Jacob : 514-797-2064</a><a class="btn line" href="tel:+15148927581">Arthur : 514-892-7581</a></div></div>
 <div>
 <form id="f">
 <div class="two"><label><span data-en="Full name">Nom complet</span><input id="nom" name="Nom" autocomplete="name" required></label>
@@ -256,7 +257,7 @@ fieldset{border:0;padding:0;margin:0}fieldset .ok{margin-top:12px;font-size:16px
 <div id="fail" role="alert" hidden><b data-en="Your request was not sent automatically.">Votre demande n'a pas pu être envoyée automatiquement.</b> <span data-en="Send it to us by text or email. It is already written:">Envoyez-la par texto ou par courriel, le message est déjà rédigé :</span><div><a class="btn red" id="sms" data-en="Text it">Par texto</a><a class="btn line" id="eml" data-en="Email it">Par courriel</a></div></div>
 <button class="btn red" id="go" data-en="Send my request">Envoyer ma demande</button>
 </form>
-<div id="done" tabindex="-1" hidden><h3 data-en="Request sent">Demande envoyée</h3><p data-en="We will contact you to confirm your date and estimate. For a quick answer, call 514-797-2064.">On vous contacte pour confirmer votre date et votre soumission. Pour une réponse rapide, appelez au 514-797-2064.</p></div>
+<div id="done" tabindex="-1" hidden><h3 data-en="Request sent">Demande envoyée</h3><p data-en="We will contact you to confirm your date and estimate. For a quick answer, call Jacob at 514-797-2064 or Arthur at 514-892-7581.">On vous contacte pour confirmer votre date et votre soumission. Pour une réponse rapide, appelez Jacob au 514-797-2064 ou Arthur au 514-892-7581.</p></div>
 </div></div></section>
 
 <style>
@@ -293,18 +294,19 @@ fieldset{border:0;padding:0;margin:0}fieldset .ok{margin-top:12px;font-size:16px
 <style>
 footer{background:var(--ink);color:#fff}footer .in{display:grid;gap:26px 60px}footer h2{font-size:28px}
 footer a{display:inline-block;padding:8px 0;overflow-wrap:anywhere}footer .tel{font:400 clamp(30px,8vw,46px)/1.2 "Archivo Black",Impact,sans-serif;text-decoration:none}
+footer .who{margin-top:14px;font-weight:600;color:#c4cce4}footer .tel{padding:0 0 4px;white-space:nowrap}
 footer .note{color:#c4cce4}
 @media(min-width:800px){footer .in{grid-template-columns:1fr 1fr}}
 .bar{display:none}@media(max-width:700px){.bar{position:sticky;bottom:0;z-index:4;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:#fff}.bar .btn{padding:8px}}
 </style>
 <footer class="band"><div class="in">
-<div><h2>Super Déménagement Montréal</h2><a class="tel" href="tel:+15147972064">514-797-2064</a><br><a href="mailto:superdemenagementmontreal@gmail.com">superdemenagementmontreal@gmail.com</a></div>
+<div><h2>Super Déménagement Montréal</h2><p class="who">Jacob</p><a class="tel" href="tel:+15147972064">514-797-2064</a><p class="who">Arthur</p><a class="tel" href="tel:+15148927581">514-892-7581</a><br><a href="mailto:superdemenagementmontreal@gmail.com">superdemenagementmontreal@gmail.com</a></div>
 <div class="note"><p data-en="Montréal, Laval, South Shore and North Shore. Residential and commercial. Storage coming soon.">Montréal, Laval, Rive-Sud et Rive-Nord. Résidentiel et commercial. Entreposage bientôt offert.</p><br>
 <p data-en="Privacy: the information in the form is used only to answer your request and organize your move. It is sent to our email through the Web3Forms service. To have it deleted, write to Jacob Valois at the address shown here.">Vie privée : les renseignements du formulaire servent seulement à répondre à votre demande et à organiser votre déménagement. Ils nous parviennent par courriel au moyen du service Web3Forms. Pour les faire supprimer, écrivez à Jacob Valois à l'adresse indiquée ici.</p></div>
 </div></footer>
 <div class="bar"><a class="btn line" href="tel:+15147972064" data-en="Call">Appeler</a><a class="btn red" href="#reserver" data-en="Book">Réserver</a></div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MovingCompany","name":"Super Déménagement Montréal","logo":"https://jackval98.github.io/Site-demenagement/logo/icone.png","telephone":"+1-514-797-2064","email":"superdemenagementmontreal@gmail.com","areaServed":["Montréal","Laval","Rive-Sud","Rive-Nord"],"priceRange":"125 $ / h"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MovingCompany","name":"Super Déménagement Montréal","logo":"https://jackval98.github.io/Site-demenagement/logo/icone.png","telephone":["+1-514-797-2064","+1-514-892-7581"],"email":"superdemenagementmontreal@gmail.com","areaServed":["Montréal","Laval","Rive-Sud","Rive-Nord"],"priceRange":"125 $ / h"}</script>
 <script>
 {
 // ---- Réglages faciles à changer ----
