@@ -101,11 +101,12 @@ nav a{white-space:nowrap}@media(max-width:1040px){nav{display:none}}
 <section class="band" id="tarif"><div class="in">
 <div><h2 data-en="One simple rate">Un seul tarif, simple</h2>
 <div class="big"><span data-en="$125">125 $</span> <small data-en="per hour">de l'heure</small></div>
-<ul><li data-en="2 movers">2 déménageurs</li><li data-en="1 truck">1 camion</li><li data-en="Insurance included">Assurance incluse</li><li data-en="Free estimate">Soumission gratuite</li><li data-en="Available 7 days a week">Disponible 7 jours sur 7</li><li data-en="4-hour minimum per job">Minimum de 4 heures par contrat</li></ul></div>
+<ul><li data-en="2 movers">2 déménageurs</li><li data-en="1 truck">1 camion</li><li data-en="Insurance included">Assurance incluse</li><li data-en="Free estimate">Soumission gratuite</li><li data-en="Available 7 days a week">Disponible 7 jours sur 7</li><li data-en="Plus 1 hour for travel to and from the job">Plus 1 heure de déplacement, aller-retour</li><li data-en="3-hour minimum charge, travel included">Minimum de 3 heures facturées, déplacement compris</li></ul></div>
 <div class="calc"><h3 data-en="Get an idea of the cost">Évaluez votre coût</h3>
-<label for="hrs"><span data-en="Move length:">Durée du déménagement :</span> <b id="hv"></b></label>
-<input id="hrs" type="range" min="4" max="12" step="1" value="5">
+<label for="hrs"><span data-en="Time worked at your place:">Durée du travail sur place :</span> <b id="hv"></b></label>
+<input id="hrs" type="range" min="2" max="12" step="1" value="4">
 <output id="tot" for="hrs"></output>
+<p id="calcul"></p>
 <p class="note" data-en="Before applicable taxes. The final price depends on the actual time worked. We help you estimate the length for free.">Avant les taxes applicables. Le prix final dépend du temps réel. On évalue la durée avec vous, gratuitement.</p>
 <a class="btn red" href="#reserver" data-en="Request a free estimate">Demander ma soumission gratuite</a></div>
 </div></section>
@@ -156,7 +157,7 @@ nav a{white-space:nowrap}@media(max-width:1040px){nav{display:none}}
 <div class="why">
 <div><h3 data-en="Quality work">Un travail de qualité</h3><p data-en="We take the time to do things right, from the first box to the last piece of furniture.">On prend le temps de bien faire les choses, de la première boîte jusqu'au dernier meuble.</p></div>
 <div><h3 data-en="Years of experience">Des années d'expérience</h3><p data-en="We have been moving people since 2020. Tight stairs and heavy furniture are familiar ground.">On fait des déménagements depuis 2020. Les escaliers serrés et les meubles lourds, on connaît ça.</p></div>
-<div><h3 data-en="A price that is easy to understand">Un prix facile à comprendre</h3><p data-en="One hourly rate for two movers, the truck and insurance. You get a free estimate before you decide.">Un seul tarif horaire pour les deux déménageurs, le camion et l'assurance. Vous recevez une soumission gratuite avant de décider.</p></div>
+<div><h3 data-en="A price that is easy to understand">Un prix facile à comprendre</h3><p data-en="One hourly rate for two movers, the truck and insurance, plus one hour for travel. You get a free estimate before you decide.">Un seul tarif horaire pour les deux déménageurs, le camion et l'assurance, plus une heure de déplacement. Vous recevez une soumission gratuite avant de décider.</p></div>
 <div><h3 data-en="Strength and technique">La force et la technique</h3><p data-en="Two high-level athletes used to working hard and staying in control.">Deux athlètes de haut niveau, habitués à travailler fort et à garder le contrôle.</p></div>
 </div></div></section>
 
@@ -280,7 +281,7 @@ fieldset{border:0;padding:0;margin:0}fieldset .ok{margin-top:12px;font-size:16px
 <details><summary data-en="How do you protect my furniture?">Comment protégez-vous mes meubles?</summary><p data-en="We wrap all furniture in blankets and add the protection fragile items need. Tell us about delicate pieces in the form.">On enveloppe tous les meubles dans des couvertures et on ajoute la protection nécessaire pour les objets fragiles. Signalez-nous vos pièces délicates dans le formulaire.</p></details>
 <details><summary data-en="How long will my move take?">Combien de temps va durer mon déménagement?</summary><p data-en="It mostly depends on how much you have, the floors, the parking and the distance between addresses. Give us those details and we will estimate the length for free.">Ça dépend surtout de la quantité de biens, des étages, du stationnement et de la distance entre les deux adresses. Donnez-nous ces détails et on évalue la durée gratuitement.</p></details>
 <details><summary data-en="Can you pack my boxes and take my furniture apart?">Pouvez-vous faire mes boîtes et démonter mes meubles?</summary><p data-en="Yes. Check the options you want in the form and we will include them in your free estimate.">Oui. Cochez les options voulues dans le formulaire et on en tient compte dans votre soumission gratuite.</p></details>
-<details><summary data-en="What if my move takes less than 4 hours?">Et si mon déménagement dure moins de 4 heures?</summary><p data-en="The minimum is 4 hours per job, which is $500 before applicable taxes.">Le minimum est de 4 heures par contrat, soit 500 $ avant les taxes applicables.</p></details>
+<details><summary data-en="How are the hours calculated?">Comment les heures sont-elles calculées?</summary><p data-en="We count the time worked, then add 1 hour for our travel to and from the job. For example, 3 hours of work comes to 4 hours charged, or $500 before applicable taxes. The minimum charge is 3 hours, travel included, or $375 before applicable taxes.">On compte le temps travaillé, puis on ajoute 1 heure pour notre déplacement aller-retour. Par exemple, 3 heures de travail donnent 4 heures facturées, soit 500 $ avant les taxes applicables. Le minimum facturé est de 3 heures, déplacement compris, soit 375 $ avant les taxes applicables.</p></details>
 <details><summary data-en="Is my date booked as soon as I send the form?">Ma date est-elle réservée dès l'envoi du formulaire?</summary><p data-en="Not yet. We check our availability, then contact you to confirm.">Pas encore. On vérifie nos disponibilités, puis on vous contacte pour confirmer.</p></details>
 </div></div></section>
 </main>
@@ -303,7 +304,7 @@ footer .note{color:#c4cce4}
 <script>
 {
 // ---- Réglages faciles à changer ----
-const COURRIEL='superdemenagementmontreal@gmail.com', TEL='+15147972064', TARIF=125;
+const COURRIEL='superdemenagementmontreal@gmail.com', TEL='+15147972064', TARIF=125, DEPLACEMENT=1, MINIMUM=3; // heures facturées = travail + déplacement, jamais moins que le minimum
 
 const $=i=>document.getElementById(i), F=$('f');
 const store=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch{return null}};
@@ -311,7 +312,7 @@ let en=false;
 
 // Langue : le français est dans la page, l'anglais dans les attributs data-en
 const tr=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.textContent,e.dataset.en]);
-const cost=()=>{const h=+$('hrs').value,t=(h*TARIF).toLocaleString(en?'en-CA':'fr-CA');$('hv').textContent=h+(en?' hours':' heures');$('tot').textContent=en?'$'+t:t+' $'};
+const cost=()=>{const h=+$('hrs').value,n=Math.max(MINIMUM,h+DEPLACEMENT),t=(n*TARIF).toLocaleString(en?'en-CA':'fr-CA');$('hv').textContent=h+(en?' hours':' heures');$('tot').textContent=en?'$'+t:t+' $';$('calcul').textContent=en?h+' h of work + '+DEPLACEMENT+' h of travel = '+n+' h charged':h+' h de travail + '+DEPLACEMENT+' h de déplacement = '+n+' h facturées'};
 const setLang=v=>{en=v;tr.forEach(([e,f,a])=>e.textContent=en?a:f);document.documentElement.lang=en?'en-CA':'fr-CA';$('lang').textContent=en?'FR':'EN';$('lang').setAttribute('aria-label',en?'Passer au français':'Switch to English');cost()};
 $('lang').onclick=()=>{setLang(!en);store('langue',en?'en':'fr')};
 $('hrs').oninput=cost;
